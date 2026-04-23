@@ -1,0 +1,12 @@
+name: Compare Cloud Pricing
+  initial_prompt: Analyze cloud providers and compare pricing for storage, compute, AI, networking, and related services. Generate and
+  maintain structured comparison data, comparison pages, and supporting docs in this repository.
+  website_repo: ever-works/compare-cloud-pricing
+  schedule: weekly
+
+  providers:
+    pipeline: codex
+
+  agents:
+    - name: comparer
+      prompt: Refresh pricing comparisons, detect major pricing changes, and improve supporting docs.
