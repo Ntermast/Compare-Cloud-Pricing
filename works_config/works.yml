@@ -1,14 +1,13 @@
 name: Compare Cloud Pricing
-  initial_prompt: Create a very small starter directory comparing cloud pricing for compute and storage. Generate only a few initial items and
-  lightweight supporting content for a smoke test.
-  model: qwen/qwen3-32b
-  website_repo: ever-works/compare-cloud-pricing
-  schedule: weekly
+initial_prompt: Create a very small starter directory comparing cloud pricing for compute and storage. Generate only a few initial items and lightweight supporting content for a smoke test.
+model: qwen/qwen3-32b
+website_repo: ever-works/compare-cloud-pricing
+schedule: weekly
 
-  providers:
-    ai: groq
-    pipeline: agent-pipeline
+providers:
+  ai: groq
+  pipeline: agent-pipeline
 
-  agents:
-    - name: comparer
-      prompt: Refresh a few pricing comparisons and keep the docs concise.
+agents:
+  - name: comparer
+  prompt: Refresh a few pricing comparisons and keep the docs concise.
