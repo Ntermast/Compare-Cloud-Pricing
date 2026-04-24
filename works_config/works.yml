@@ -10,4 +10,4 @@ providers:
 
 agents:
   - name: comparer
-  prompt: Refresh a few pricing comparisons and keep the docs concise.
+    prompt: Refresh a few pricing comparisons and keep the docs concise.
